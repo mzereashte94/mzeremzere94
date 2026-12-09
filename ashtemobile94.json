@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 857722060,
+            "name": "Office Jerk",
+            "version": "2.5.20",
+            "size": "178.55 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114690/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+            "download_url": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+            "bundleIdentifier": "com.fluik.OfficeJerk",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114690/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.5.20",
+                    "date": "2026-12-09T14:20:21.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+                    "size": 187223244,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 520101287,
             "name": "Payback 2",
             "version": "2.106.19",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/9f5d369d-36dc-4a98-b153-2047b60e7d8d/download",
                     "size": 281406341,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 527990433,
-            "name": "Cooking Wonder: Cooking Games",
-            "version": "2.83.0",
-            "size": "244.68 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/148010/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a2058a7b-cf97-4aad-8799-0602fa4c7796/download",
-            "download_url": "https://check0ver.net/en/iapps/a2058a7b-cf97-4aad-8799-0602fa4c7796/download",
-            "bundleIdentifier": "com.wonderlegend.cookingwonder",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/148010/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.83.0",
-                    "date": "2026-12-06T10:51:14.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a2058a7b-cf97-4aad-8799-0602fa4c7796/download",
-                    "size": 256565575,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
