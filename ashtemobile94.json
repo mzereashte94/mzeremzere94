@@ -10,6 +10,652 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 768638856,
+            "name": "Pickaxe King Island",
+            "version": "471.1",
+            "size": "112.77 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114970/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9f74c911-fe37-44f5-a901-4e527b939356/download",
+            "download_url": "https://check0ver.net/en/iapps/9f74c911-fe37-44f5-a901-4e527b939356/download",
+            "bundleIdentifier": "com.rogueuniongames.pickaxekingisland",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114970/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "471.1",
+                    "date": "2026-12-17T23:04:46.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9f74c911-fe37-44f5-a901-4e527b939356/download",
+                    "size": 118247915,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 464248389,
+            "name": "Kusina Ko: Restaurant Sim",
+            "version": "2.0.1",
+            "size": "90.98 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185219/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
+            "download_url": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
+            "bundleIdentifier": "com.fyntratechnologies.kusinako",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185219/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.0.1",
+                    "date": "2026-12-17T23:02:47.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
+                    "size": 95399444,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 818992923,
+            "name": "Self Care Vampire",
+            "version": "1.5.1",
+            "size": "206.04 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173119/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
+            "download_url": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
+            "bundleIdentifier": "com.lumiinteractive.selfcarevampire",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173119/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.5.1",
+                    "date": "2026-12-17T22:37:59.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
+                    "size": 216048599,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 302927582,
+            "name": "Gumslinger 2: Ducks & Nukes",
+            "version": "1.5.1",
+            "size": "295.78 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/130411/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
+            "download_url": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
+            "bundleIdentifier": "se.itatake.gumslinger2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/130411/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.5.1",
+                    "date": "2026-12-17T22:36:07.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
+                    "size": 310147809,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 45106491,
+            "name": "Solitaire Truck Deluxe",
+            "version": "3.10.1",
+            "size": "278.53 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/156929/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a250cfae-f011-4e62-9d40-8dd1b032543c/download",
+            "download_url": "https://check0ver.net/en/iapps/a250cfae-f011-4e62-9d40-8dd1b032543c/download",
+            "bundleIdentifier": "com.duole.solitaire.zen.home.design.patience.free.card.games",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/156929/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "3.10.1",
+                    "date": "2026-12-17T22:17:33.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a250cfae-f011-4e62-9d40-8dd1b032543c/download",
+                    "size": 292059873,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 312467393,
+            "name": "Brain Test 4: Tricky Friends",
+            "version": "1.54.0",
+            "size": "169.21 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117592/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9c725e62-05ec-4515-be67-23e2ed17777f/download",
+            "download_url": "https://check0ver.net/en/iapps/9c725e62-05ec-4515-be67-23e2ed17777f/download",
+            "bundleIdentifier": "com.unicostudio.braintest4",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117592/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.54.0",
+                    "date": "2026-12-17T22:00:50.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9c725e62-05ec-4515-be67-23e2ed17777f/download",
+                    "size": 177429544,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 761371107,
+            "name": "Brain Test: Tricky Puzzles",
+            "version": "2.783.0",
+            "size": "148.55 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117121/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9cd4c39f-0e99-4f84-bfb2-4e27a0e05669/download",
+            "download_url": "https://check0ver.net/en/iapps/9cd4c39f-0e99-4f84-bfb2-4e27a0e05669/download",
+            "bundleIdentifier": "com.unicostudio.braintest",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117121/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.783.0",
+                    "date": "2026-12-17T21:56:42.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9cd4c39f-0e99-4f84-bfb2-4e27a0e05669/download",
+                    "size": 155765964,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 269926353,
+            "name": "Going Balls",
+            "version": "1.4.43",
+            "size": "219.43 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181541/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a356c6bf-8b88-4507-a083-c80a424e2efb/download",
+            "download_url": "https://check0ver.net/en/iapps/a356c6bf-8b88-4507-a083-c80a424e2efb/download",
+            "bundleIdentifier": "com.pronetis.ironballride2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181541/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.4.43",
+                    "date": "2026-12-17T21:51:29.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a356c6bf-8b88-4507-a083-c80a424e2efb/download",
+                    "size": 230089031,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 763523437,
+            "name": "Art of War: Legions",
+            "version": "7.8.4",
+            "size": "332.88 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117577/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e9c05ac-936e-4ce1-b226-3bc5ec757529/download",
+            "download_url": "https://check0ver.net/en/iapps/9e9c05ac-936e-4ce1-b226-3bc5ec757529/download",
+            "bundleIdentifier": "com.addictive.strategy.artofwar",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117577/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "7.8.4",
+                    "date": "2026-12-17T21:34:54.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e9c05ac-936e-4ce1-b226-3bc5ec757529/download",
+                    "size": 349049978,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 532625482,
+            "name": "Dark Merge Farm: Mystery Story",
+            "version": "1.100",
+            "size": "114.33 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/182555/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a35f88be-7947-481e-b421-0548bd290f79/download",
+            "download_url": "https://check0ver.net/en/iapps/a35f88be-7947-481e-b421-0548bd290f79/download",
+            "bundleIdentifier": "com.ArrugaCorp.DarkMerge",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/182555/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.100",
+                    "date": "2026-12-17T21:33:29.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a35f88be-7947-481e-b421-0548bd290f79/download",
+                    "size": 119883694,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 466851898,
+            "name": "PLOTWARD",
+            "version": "1.025",
+            "size": "69.83 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/182425/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a35e9fc5-b2ef-4bad-8637-916140b0b35c/download",
+            "download_url": "https://check0ver.net/en/iapps/a35e9fc5-b2ef-4bad-8637-916140b0b35c/download",
+            "bundleIdentifier": "com.PLNB.PLOTWARD",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/182425/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.025",
+                    "date": "2026-12-17T21:22:25.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a35e9fc5-b2ef-4bad-8637-916140b0b35c/download",
+                    "size": 73222062,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 944799886,
+            "name": "World Conqueror 4",
+            "version": "3.6.2",
+            "size": "169.51 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117390/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
+            "download_url": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
+            "bundleIdentifier": "com.zhangyue.wc4",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117390/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "3.6.2",
+                    "date": "2026-12-17T21:21:29.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
+                    "size": 177744117,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 391202620,
+            "name": "Hole Master - Eat The World",
+            "version": "0.8.7",
+            "size": "503.02 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/121977/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a127417f-d212-4a0f-9f40-46bcfc1bd6fe/download",
+            "download_url": "https://check0ver.net/en/iapps/a127417f-d212-4a0f-9f40-46bcfc1bd6fe/download",
+            "bundleIdentifier": "com.hole.master.eat.world.game",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/121977/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "0.8.7",
+                    "date": "2026-12-17T21:19:44.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a127417f-d212-4a0f-9f40-46bcfc1bd6fe/download",
+                    "size": 527454699,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 566594187,
+            "name": "Farmdale - magic family game",
+            "version": "6.4.2",
+            "size": "161.2 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/145177/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a1103952-e683-4f8a-a142-4ec8700bb1c9/download",
+            "download_url": "https://check0ver.net/en/iapps/a1103952-e683-4f8a-a142-4ec8700bb1c9/download",
+            "bundleIdentifier": "com.gamegarden.fd",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/145177/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "6.4.2",
+                    "date": "2026-12-17T21:18:53.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a1103952-e683-4f8a-a142-4ec8700bb1c9/download",
+                    "size": 169030451,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 301626821,
+            "name": "Zombies vs. Towers",
+            "version": "13.1.197",
+            "size": "116.1 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116567/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9f2511c7-d268-4cf5-97ba-c9037a378b81/download",
+            "download_url": "https://check0ver.net/en/iapps/9f2511c7-d268-4cf5-97ba-c9037a378b81/download",
+            "bundleIdentifier": "com.edenap.z2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116567/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "13.1.197",
+                    "date": "2026-12-17T21:11:45.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9f2511c7-d268-4cf5-97ba-c9037a378b81/download",
+                    "size": 121739673,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 191142719,
+            "name": "Knight Survivor",
+            "version": "1.2.8",
+            "size": "390.07 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/147103/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a1ff6bca-5f89-4d96-a17b-19ef4cb52249/download",
+            "download_url": "https://check0ver.net/en/iapps/a1ff6bca-5f89-4d96-a17b-19ef4cb52249/download",
+            "bundleIdentifier": "com.zykj.princessknight",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/147103/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.2.8",
+                    "date": "2026-12-17T21:09:59.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a1ff6bca-5f89-4d96-a17b-19ef4cb52249/download",
+                    "size": 409018040,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 108007703,
+            "name": "Island War: Raid",
+            "version": "6.1.3",
+            "size": "310.62 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/119523/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e722472-1174-40ef-8fbc-263228d132c7/download",
+            "download_url": "https://check0ver.net/en/iapps/9e722472-1174-40ef-8fbc-263228d132c7/download",
+            "bundleIdentifier": "com.addictive.strategy.island.clash",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/119523/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "6.1.3",
+                    "date": "2026-12-17T21:07:19.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e722472-1174-40ef-8fbc-263228d132c7/download",
+                    "size": 325708677,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 192272279,
             "name": "Airport Empire 2026",
             "version": "1.10.0",
@@ -5027,7 +5673,7 @@
         },
         {
             "id": 590192955,
-            "name": "Icebound Secrets・Hidden Object",
+            "name": "Icebound Secrets 1: Frostwood",
             "version": "6.17.17",
             "size": "792.32 MB",
             "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117001/512x512bb.jpg",
@@ -5634,44 +6280,6 @@
             "patreon": []
         },
         {
-            "id": 818992923,
-            "name": "Self Care Vampire",
-            "version": "1.5.0",
-            "size": "206.05 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173119/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
-            "download_url": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
-            "bundleIdentifier": "com.lumiinteractive.selfcarevampire",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173119/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.5.0",
-                    "date": "2026-12-16T21:44:44.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a30b4400-d6fe-4824-9c8b-8567da418645/download",
-                    "size": 216059084,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
             "id": 157129783,
             "name": "Wordscapes - Word Game",
             "version": "3.14.80",
@@ -5697,44 +6305,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a14258a8-5129-47d2-8175-a999c8bc1d20/download",
                     "size": 200131215,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 464248389,
-            "name": "Kusina Ko: Restaurant Sim",
-            "version": "2.0",
-            "size": "87.82 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185219/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
-            "download_url": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
-            "bundleIdentifier": "com.fyntratechnologies.kusinako",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185219/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.0",
-                    "date": "2026-12-16T21:05:11.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a376e607-89f6-40ce-a06d-4c8af9b5d635/download",
-                    "size": 92085944,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
@@ -8598,44 +9168,6 @@
             "patreon": []
         },
         {
-            "id": 302927582,
-            "name": "Gumslinger 2: Ducks & Nukes",
-            "version": "1.5",
-            "size": "295.73 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/130411/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
-            "download_url": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
-            "bundleIdentifier": "se.itatake.gumslinger2",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/130411/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.5",
-                    "date": "2026-12-16T08:19:45.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a0e2e4ad-d814-4fc8-b03a-9196ee005352/download",
-                    "size": 310095380,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
             "id": 754172168,
             "name": "【OSHI NO KO】Puzzle Star",
             "version": "1.5.3",
@@ -10105,538 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a34bd6d4-9582-4b43-ad5b-3f6f25181c0f/download",
                     "size": 481233469,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 324072231,
-            "name": "EvoCreo2: Monster Trainer RPG",
-            "version": "2.5.4",
-            "size": "209.25 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117911/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9e6cb575-d443-4c10-b07e-468e0a12902f/download",
-            "download_url": "https://check0ver.net/en/iapps/9e6cb575-d443-4c10-b07e-468e0a12902f/download",
-            "bundleIdentifier": "com.ilmfinity.evocreo2",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117911/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.5.4",
-                    "date": "2026-12-16T01:56:18.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9e6cb575-d443-4c10-b07e-468e0a12902f/download",
-                    "size": 219414528,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 740009764,
-            "name": "Shooo Yokai: Roguelike TD RPG",
-            "version": "1.0.10",
-            "size": "280.28 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179812/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a348267a-5b1f-45c4-a5ad-d3b6ddbbd33a/download",
-            "download_url": "https://check0ver.net/en/iapps/a348267a-5b1f-45c4-a5ad-d3b6ddbbd33a/download",
-            "bundleIdentifier": "com.pongvn.tg",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179812/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.10",
-                    "date": "2026-12-16T01:52:31.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a348267a-5b1f-45c4-a5ad-d3b6ddbbd33a/download",
-                    "size": 293894881,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 316132459,
-            "name": "Dino Merge: Jurassic Zoo",
-            "version": "0.0.32",
-            "size": "476.68 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/136465/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a1b0f82e-43e7-45c3-928a-e75fbcdb5ff0/download",
-            "download_url": "https://check0ver.net/en/iapps/a1b0f82e-43e7-45c3-928a-e75fbcdb5ff0/download",
-            "bundleIdentifier": "park.dragon.pocket.match",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/136465/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.0.32",
-                    "date": "2026-12-16T01:50:33.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a1b0f82e-43e7-45c3-928a-e75fbcdb5ff0/download",
-                    "size": 499835207,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 143782300,
-            "name": "Cube Crusher 3D!",
-            "version": "2073.1.0",
-            "size": "111.22 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173340/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a30d405d-9526-4c96-9ee3-c5bed54338ea/download",
-            "download_url": "https://check0ver.net/en/iapps/a30d405d-9526-4c96-9ee3-c5bed54338ea/download",
-            "bundleIdentifier": "com.ZenithGames.PuzzlePush",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173340/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2073.1.0",
-                    "date": "2026-12-16T01:40:15.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a30d405d-9526-4c96-9ee3-c5bed54338ea/download",
-                    "size": 116622622,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 204423681,
-            "name": "Only One",
-            "version": "1.3054",
-            "size": "39.37 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/164051/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a2ab9ad9-cc5b-4b33-92fd-7ae31397dcb6/download",
-            "download_url": "https://check0ver.net/en/iapps/a2ab9ad9-cc5b-4b33-92fd-7ae31397dcb6/download",
-            "bundleIdentifier": "com.rebelbinary.onlyone",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/164051/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.3054",
-                    "date": "2026-12-16T01:34:24.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a2ab9ad9-cc5b-4b33-92fd-7ae31397dcb6/download",
-                    "size": 41282437,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 590807750,
-            "name": "Foodie Pop!",
-            "version": "1.25",
-            "size": "225.6 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179524/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a3458a56-b443-4b40-a25c-684e979c7350/download",
-            "download_url": "https://check0ver.net/en/iapps/a3458a56-b443-4b40-a25c-684e979c7350/download",
-            "bundleIdentifier": "com.abi.foodpop",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179524/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.25",
-                    "date": "2026-12-16T01:29:11.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a3458a56-b443-4b40-a25c-684e979c7350/download",
-                    "size": 236558745,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 897956483,
-            "name": "Tiny Tower Vegas Casino",
-            "version": "1.5.2",
-            "size": "51.69 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185472/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a3789975-dc21-4416-a429-a37fb6f2e441/download",
-            "download_url": "https://check0ver.net/en/iapps/a3789975-dc21-4416-a429-a37fb6f2e441/download",
-            "bundleIdentifier": "com.nimblebit.vegas",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185472/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.5.2",
-                    "date": "2026-12-16T01:17:12.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a3789975-dc21-4416-a429-a37fb6f2e441/download",
-                    "size": 54200893,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 944799886,
-            "name": "World Conqueror 4",
-            "version": "3.6.1",
-            "size": "169.52 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117390/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
-            "download_url": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
-            "bundleIdentifier": "com.zhangyue.wc4",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117390/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "3.6.1",
-                    "date": "2026-12-16T01:17:09.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9eaa36c5-11b1-47d7-b7bc-eb730a92d553/download",
-                    "size": 177754603,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 154279262,
-            "name": "DCKO: Super Hero Fighting Game",
-            "version": "0.4.4",
-            "size": "165.45 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177906/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a337a67d-ec4a-403d-9bb7-4db9c10fb37d/download",
-            "download_url": "https://check0ver.net/en/iapps/a337a67d-ec4a-403d-9bb7-4db9c10fb37d/download",
-            "bundleIdentifier": "com.dropfake.wb.dcko",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177906/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.4.4",
-                    "date": "2026-12-16T00:37:53.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a337a67d-ec4a-403d-9bb7-4db9c10fb37d/download",
-                    "size": 173486899,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 241348609,
-            "name": "Ninja Fishing",
-            "version": "2.21.5",
-            "size": "149.75 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/145821/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a1f92f30-2d84-4b2d-a5ed-44f56f3b4a33/download",
-            "download_url": "https://check0ver.net/en/iapps/a1f92f30-2d84-4b2d-a5ed-44f56f3b4a33/download",
-            "bundleIdentifier": "com.gamenauts.ninjafishing",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/145821/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.21.5",
-                    "date": "2026-12-16T00:35:06.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a1f92f30-2d84-4b2d-a5ed-44f56f3b4a33/download",
-                    "size": 157024256,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 966716172,
-            "name": "Endless Wander - Roguelike RPG",
-            "version": "4.3.9",
-            "size": "391.85 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117455/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9ee6ec8b-d12f-4174-9c26-93f855021764/download",
-            "download_url": "https://check0ver.net/en/iapps/9ee6ec8b-d12f-4174-9c26-93f855021764/download",
-            "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117455/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "4.3.9",
-                    "date": "2026-12-15T22:48:11.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9ee6ec8b-d12f-4174-9c26-93f855021764/download",
-                    "size": 410884505,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 462123414,
-            "name": "Super Goal: Fun Soccer Game",
-            "version": "0.2.58",
-            "size": "133.32 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117320/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9c890c3c-a4d1-4089-9470-cbf09100782b/download",
-            "download_url": "https://check0ver.net/en/iapps/9c890c3c-a4d1-4089-9470-cbf09100782b/download",
-            "bundleIdentifier": "com.soccer.football.kick.crazy",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117320/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.2.58",
-                    "date": "2026-12-15T22:22:28.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9c890c3c-a4d1-4089-9470-cbf09100782b/download",
-                    "size": 139796152,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 687869506,
-            "name": "Pocket Land!",
-            "version": "0.133.1",
-            "size": "154.76 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/119537/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9c80efdc-4eb6-4662-94a7-44cbd94e45de/download",
-            "download_url": "https://check0ver.net/en/iapps/9c80efdc-4eb6-4662-94a7-44cbd94e45de/download",
-            "bundleIdentifier": "gs.hadi.pocketisland",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/119537/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.133.1",
-                    "date": "2026-12-15T21:37:22.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9c80efdc-4eb6-4662-94a7-44cbd94e45de/download",
-                    "size": 162277621,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 796734533,
-            "name": "Mansion Tale: Merge Secrets",
-            "version": "1.169.3",
-            "size": "179.69 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/160631/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a28428a2-d76b-4025-9b4e-f8909681cb57/download",
-            "download_url": "https://check0ver.net/en/iapps/a28428a2-d76b-4025-9b4e-f8909681cb57/download",
-            "bundleIdentifier": "com.tapclap.merge.mansiontale",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/160631/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.169.3",
-                    "date": "2026-12-15T21:35:05.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a28428a2-d76b-4025-9b4e-f8909681cb57/download",
-                    "size": 188418621,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
