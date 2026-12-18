@@ -10,6 +10,234 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 587794196,
+            "name": "Bowmasters - Multiplayer Games",
+            "version": "12.1.1",
+            "size": "237.12 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115886/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e53cb02-451c-4d9f-af6f-1114182cf048/download",
+            "download_url": "https://check0ver.net/en/iapps/9e53cb02-451c-4d9f-af6f-1114182cf048/download",
+            "bundleIdentifier": "com.playgendary.bowmasters",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115886/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "12.1.1",
+                    "date": "2026-12-18T00:51:38.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e53cb02-451c-4d9f-af6f-1114182cf048/download",
+                    "size": 248638341,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 916425626,
+            "name": "Hunters Origin",
+            "version": "2.0.15",
+            "size": "182.74 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116192/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9fcfb3ef-e2b8-428e-963a-201ce8961f15/download",
+            "download_url": "https://check0ver.net/en/iapps/9fcfb3ef-e2b8-428e-963a-201ce8961f15/download",
+            "bundleIdentifier": "com.hunters.legacy",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116192/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.0.15",
+                    "date": "2026-12-18T00:25:06.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9fcfb3ef-e2b8-428e-963a-201ce8961f15/download",
+                    "size": 191616778,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 882324022,
+            "name": "Dead Ahead: Roadside",
+            "version": "0.8.3201",
+            "size": "158.09 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/180157/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a2ea5dc6-9e42-4c02-83cd-9df5f7a5491c/download",
+            "download_url": "https://check0ver.net/en/iapps/a2ea5dc6-9e42-4c02-83cd-9df5f7a5491c/download",
+            "bundleIdentifier": "com.mobirate.deadaheadgo",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/180157/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "0.8.3201",
+                    "date": "2026-12-18T00:11:43.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a2ea5dc6-9e42-4c02-83cd-9df5f7a5491c/download",
+                    "size": 165769379,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 204527806,
+            "name": "LuLu's: Night Market Cooking",
+            "version": "2.2.2",
+            "size": "166.23 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181247/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a353a717-0c75-4500-a317-1e937b6c62c4/download",
+            "download_url": "https://check0ver.net/en/iapps/a353a717-0c75-4500-a317-1e937b6c62c4/download",
+            "bundleIdentifier": "com.machettelabs.lulus",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181247/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.2.2",
+                    "date": "2026-12-18T00:08:18.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a353a717-0c75-4500-a317-1e937b6c62c4/download",
+                    "size": 174304788,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 289835261,
+            "name": "Abyss Rush: Sub Survival RPG",
+            "version": "1.0.4",
+            "size": "174.52 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179471/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a3455b6b-b4ec-4bd5-8e7c-71b09b18cbd6/download",
+            "download_url": "https://check0ver.net/en/iapps/a3455b6b-b4ec-4bd5-8e7c-71b09b18cbd6/download",
+            "bundleIdentifier": "com.leoncorpcore.deepsea",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/179471/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.0.4",
+                    "date": "2026-12-18T00:06:33.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a3455b6b-b4ec-4bd5-8e7c-71b09b18cbd6/download",
+                    "size": 182997483,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 421777315,
+            "name": "Potion Punch 2",
+            "version": "3.50.00",
+            "size": "609.41 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117599/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e65ad04-5b52-46f8-b104-79bb3888f635/download",
+            "download_url": "https://check0ver.net/en/iapps/9e65ad04-5b52-46f8-b104-79bb3888f635/download",
+            "bundleIdentifier": "com.monstronauts.potionpunch2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117599/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "3.50.00",
+                    "date": "2026-12-17T23:52:54.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e65ad04-5b52-46f8-b104-79bb3888f635/download",
+                    "size": 639012700,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 768638856,
             "name": "Pickaxe King Island",
             "version": "471.1",
@@ -10409,234 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/9e455bc6-ee31-4bda-b086-776a47842819/download",
                     "size": 894110269,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 62036648,
-            "name": "Avalar: Raid of Shadow",
-            "version": "02.96.00",
-            "size": "828.44 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114853/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9f719dbb-a873-4304-b260-f5ee5286231e/download",
-            "download_url": "https://check0ver.net/en/iapps/9f719dbb-a873-4304-b260-f5ee5286231e/download",
-            "bundleIdentifier": "com.vtwo.atwo.epl.as",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114853/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "02.96.00",
-                    "date": "2026-12-16T02:39:59.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9f719dbb-a873-4304-b260-f5ee5286231e/download",
-                    "size": 868682301,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 897775441,
-            "name": "Seraph Idle",
-            "version": "1.13.0",
-            "size": "228.02 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177430/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a3345a83-2216-4f10-a9ec-c85911db8033/download",
-            "download_url": "https://check0ver.net/en/iapps/a3345a83-2216-4f10-a9ec-c85911db8033/download",
-            "bundleIdentifier": "com.jual.angel",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177430/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.13.0",
-                    "date": "2026-12-16T02:17:28.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a3345a83-2216-4f10-a9ec-c85911db8033/download",
-                    "size": 239096299,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 701270185,
-            "name": "Pirates of the Caribbean : ToW",
-            "version": "1.0.374",
-            "size": "413.47 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/178279/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a33b0f1e-55f5-4162-a3a2-8df5b0281823/download",
-            "download_url": "https://check0ver.net/en/iapps/a33b0f1e-55f5-4162-a3a2-8df5b0281823/download",
-            "bundleIdentifier": "com.joycity.potc",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/178279/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.374",
-                    "date": "2026-12-16T02:13:38.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a33b0f1e-55f5-4162-a3a2-8df5b0281823/download",
-                    "size": 433554718,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 261733495,
-            "name": "Disney Emoji Blitz Game",
-            "version": "81.0.1",
-            "size": "167.11 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115048/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9c8f4978-ae41-4325-9e77-0c18896b9e58/download",
-            "download_url": "https://check0ver.net/en/iapps/9c8f4978-ae41-4325-9e77-0c18896b9e58/download",
-            "bundleIdentifier": "com.disney.emojimatch",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115048/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "81.0.1",
-                    "date": "2026-12-16T02:09:57.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9c8f4978-ae41-4325-9e77-0c18896b9e58/download",
-                    "size": 175227535,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 913817025,
-            "name": "HungryAliens",
-            "version": "1589",
-            "size": "285.55 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114973/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9e8a5b4f-4a29-46e3-883d-d18b9dd56b30/download",
-            "download_url": "https://check0ver.net/en/iapps/9e8a5b4f-4a29-46e3-883d-d18b9dd56b30/download",
-            "bundleIdentifier": "com.DetailGames.HungryAliens",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114973/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1589",
-                    "date": "2026-12-16T02:07:43.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9e8a5b4f-4a29-46e3-883d-d18b9dd56b30/download",
-                    "size": 299420876,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 157130920,
-            "name": "Warhammer Survivors",
-            "version": "3.0.2",
-            "size": "458.94 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/180094/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a34bd6d4-9582-4b43-ad5b-3f6f25181c0f/download",
-            "download_url": "https://check0ver.net/en/iapps/a34bd6d4-9582-4b43-ad5b-3f6f25181c0f/download",
-            "bundleIdentifier": "com.AurochDigital.WarhammerSurvivors",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/180094/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "3.0.2",
-                    "date": "2026-12-16T02:02:58.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a34bd6d4-9582-4b43-ad5b-3f6f25181c0f/download",
-                    "size": 481233469,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
