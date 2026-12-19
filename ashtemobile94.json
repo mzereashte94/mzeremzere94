@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 107786267,
+            "name": "Toca Boca World: Game & Play",
+            "version": "1.144.1",
+            "size": "790.98 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115520/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9cdff433-db3a-4fe4-a306-1a7033362c0e/download",
+            "download_url": "https://check0ver.net/en/iapps/9cdff433-db3a-4fe4-a306-1a7033362c0e/download",
+            "bundleIdentifier": "com.tocaboca.tocalifeworld",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115520/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.144.1",
+                    "date": "2026-12-19T21:38:23.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9cdff433-db3a-4fe4-a306-1a7033362c0e/download",
+                    "size": 829402644,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 751791027,
             "name": "Merge Fashion: Romance Story",
             "version": "3.4.2",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a37b2464-8689-4fc0-a635-0ae6fcf25a0e/download",
                     "size": 225349468,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 537695223,
-            "name": "animal restaurant",
-            "version": "12.35",
-            "size": "522.2 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185920/be17f316-b312-4484-8add-682e0f363617.png",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a37b533b-23bf-41e1-b4ad-b365a0ab664f/download",
-            "download_url": "https://check0ver.net/en/iapps/a37b533b-23bf-41e1-b4ad-b365a0ab664f/download",
-            "bundleIdentifier": "droidhang.twgame.restaurant",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185920/be17f316-b312-4484-8add-682e0f363617.png",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "12.35",
-                    "date": "2026-12-17T10:57:44.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a37b533b-23bf-41e1-b4ad-b365a0ab664f/download",
-                    "size": 547566387,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
