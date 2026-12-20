@@ -10,6 +10,120 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 130801971,
+            "name": "Home, Planet & Hunters",
+            "version": "1.2.18",
+            "size": "566.37 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186813/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a381e5e2-b2af-4bb4-87d0-2c24e1e6e5e9/download",
+            "download_url": "https://check0ver.net/en/iapps/a381e5e2-b2af-4bb4-87d0-2c24e1e6e5e9/download",
+            "bundleIdentifier": "com.bpgames.hph",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186813/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.2.18",
+                    "date": "2026-12-20T16:27:14.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a381e5e2-b2af-4bb4-87d0-2c24e1e6e5e9/download",
+                    "size": 593881989,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 857722060,
+            "name": "Office Jerk",
+            "version": "2.5.21",
+            "size": "178.66 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114690/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+            "download_url": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+            "bundleIdentifier": "com.fluik.OfficeJerk",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/114690/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.5.21",
+                    "date": "2026-12-20T16:15:06.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e8e798f-42eb-4a53-86a2-67c2a1ba0c06/download",
+                    "size": 187338588,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 958225575,
+            "name": "Idlemon: Monster Catching RPG",
+            "version": "2026.1219.1344",
+            "size": "72.42 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186043/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
+            "download_url": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
+            "bundleIdentifier": "com.insanegoblin.idlemon",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186043/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2026.1219.1344",
+                    "date": "2026-12-20T16:13:17.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
+                    "size": 75937873,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 26285924,
             "name": "Doner Days: Kebab Cooking Game",
             "version": "1.8.1",
@@ -10308,44 +10422,6 @@
             "patreon": []
         },
         {
-            "id": 958225575,
-            "name": "Idlemon: Monster Catching RPG",
-            "version": "2026.1214.1110",
-            "size": "70.28 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186043/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
-            "download_url": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
-            "bundleIdentifier": "com.insanegoblin.idlemon",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186043/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2026.1214.1110",
-                    "date": "2026-12-17T19:11:29.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a37bf04b-9cef-4431-836e-4d16fd09b5d3/download",
-                    "size": 73693921,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
             "id": 181882570,
             "name": "ACADEM DREAMS: Adventure Saga",
             "version": "1.1.5",
@@ -10561,82 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a1dd168e-5a59-41d7-840d-1a560e7b2635/download",
                     "size": 1267015352,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 493415693,
-            "name": "Nom Nom: Restaurant Fever",
-            "version": "0.44",
-            "size": "595.95 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/142328/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a1597545-ad7e-4883-b16d-71cf7986f212/download",
-            "download_url": "https://check0ver.net/en/iapps/a1597545-ad7e-4883-b16d-71cf7986f212/download",
-            "bundleIdentifier": "games.zero1.chefmaster",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/142328/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.44",
-                    "date": "2026-12-17T17:36:36.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a1597545-ad7e-4883-b16d-71cf7986f212/download",
-                    "size": 624898867,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 146976041,
-            "name": "Candy Pop Story : Match 3",
-            "version": "1.75.1215",
-            "size": "149.45 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116996/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9efb4100-9bb2-4b5f-8218-895effc690a5/download",
-            "download_url": "https://check0ver.net/en/iapps/9efb4100-9bb2-4b5f-8218-895effc690a5/download",
-            "bundleIdentifier": "com.gamoper.candysweetstory.ios",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/116996/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.75.1215",
-                    "date": "2026-12-17T17:35:24.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9efb4100-9bb2-4b5f-8218-895effc690a5/download",
-                    "size": 156709683,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
