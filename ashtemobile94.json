@@ -10,6 +10,82 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 942694973,
+            "name": "Car Parking Multiplayer",
+            "version": "4.10.0",
+            "size": "2.35 GB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/175347/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a32125c3-03ff-450b-adfe-aa28ce3ccc28/download",
+            "download_url": "https://check0ver.net/en/iapps/a32125c3-03ff-450b-adfe-aa28ce3ccc28/download",
+            "bundleIdentifier": "com.aidana.cardriving.ios",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/175347/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "4.10.0",
+                    "date": "2026-12-20T11:49:32.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a32125c3-03ff-450b-adfe-aa28ce3ccc28/download",
+                    "size": 2523293286,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 206006090,
+            "name": "We Are Warriors!",
+            "version": "1.69.0",
+            "size": "106.53 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115060/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9c848045-c7df-4d2b-8eae-d95d3145dec7/download",
+            "download_url": "https://check0ver.net/en/iapps/9c848045-c7df-4d2b-8eae-d95d3145dec7/download",
+            "bundleIdentifier": "com.vjsjlqvlmp.wearewarriors",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115060/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.69.0",
+                    "date": "2026-12-20T11:19:06.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9c848045-c7df-4d2b-8eae-d95d3145dec7/download",
+                    "size": 111704801,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 470612998,
             "name": "Potion Craft",
             "version": "2.0.3",
@@ -10561,82 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a323a247-8d46-462d-bcb7-f07d04e5dacc/download",
                     "size": 234901995,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 925837320,
-            "name": "Astra Squad",
-            "version": "1.0.6",
-            "size": "385.32 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/155498/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a244e1ab-c84f-4d10-a6bf-d001bce4b318/download",
-            "download_url": "https://check0ver.net/en/iapps/a244e1ab-c84f-4d10-a6bf-d001bce4b318/download",
-            "bundleIdentifier": "com.astra.squad",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/155498/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.6",
-                    "date": "2026-12-17T16:08:02.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a244e1ab-c84f-4d10-a6bf-d001bce4b318/download",
-                    "size": 404037304,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 668739385,
-            "name": "Candy Crush Solitaire",
-            "version": "1.39.83",
-            "size": "237.59 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/120594/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9ea65287-59b9-4118-be14-2e1ee1c7f73c/download",
-            "download_url": "https://check0ver.net/en/iapps/9ea65287-59b9-4118-be14-2e1ee1c7f73c/download",
-            "bundleIdentifier": "com.midasplayer.apps.candysolitaire",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/120594/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.39.83",
-                    "date": "2026-12-17T15:50:46.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9ea65287-59b9-4118-be14-2e1ee1c7f73c/download",
-                    "size": 249131171,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
