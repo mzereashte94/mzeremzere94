@@ -10,6 +10,120 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 451334207,
+            "name": "Tile Home: Triple Match",
+            "version": "2.6.4",
+            "size": "197.21 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/142786/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a1e534a3-b692-4881-92f6-0383bdbbe322/download",
+            "download_url": "https://check0ver.net/en/iapps/a1e534a3-b692-4881-92f6-0383bdbbe322/download",
+            "bundleIdentifier": "com.tile.travel.triple.match",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/142786/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.6.4",
+                    "date": "2026-12-22T21:01:03.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a1e534a3-b692-4881-92f6-0383bdbbe322/download",
+                    "size": 206789672,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 709529490,
+            "name": "Avatar World ®",
+            "version": "1.234",
+            "size": "1.52 GB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/187291/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a3862a35-03f2-4685-95db-4ca593a1837c/download",
+            "download_url": "https://check0ver.net/en/iapps/a3862a35-03f2-4685-95db-4ca593a1837c/download",
+            "bundleIdentifier": "com.pazugames.avatarworld",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/187291/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.234",
+                    "date": "2026-12-22T19:36:51.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a3862a35-03f2-4685-95db-4ca593a1837c/download",
+                    "size": 1632087572,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 536823993,
+            "name": "Toca Boca Jr: Fun Kids Games",
+            "version": "4.7.3",
+            "size": "404.49 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/136515/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a1b1381a-7c49-4bca-b1c6-40d4e1a4dcb0/download",
+            "download_url": "https://check0ver.net/en/iapps/a1b1381a-7c49-4bca-b1c6-40d4e1a4dcb0/download",
+            "bundleIdentifier": "com.tocaboca.tocakitchen2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/136515/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "4.7.3",
+                    "date": "2026-12-22T18:56:53.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a1b1381a-7c49-4bca-b1c6-40d4e1a4dcb0/download",
+                    "size": 424138506,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 934492251,
             "name": "Match 3D",
             "version": "1246.9.0",
@@ -127,7 +241,7 @@
             "id": 90489794,
             "name": "Coffee Mania - Sorting Jam",
             "version": "1.6.30",
-            "size": "193.37 MB",
+            "size": "194.29 MB",
             "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/187262/512x512bb.jpg",
             "badge": "",
             "type": "games",
@@ -148,7 +262,7 @@
                     "date": "2026-12-22T17:13:56.000000Z",
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a386021a-7488-43c1-ae95-0635d43578f7/download",
-                    "size": 202763141,
+                    "size": 203727831,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
@@ -1075,7 +1189,7 @@
         },
         {
             "id": 979931060,
-            "name": "MIST: Offline Zombie Survival",
+            "name": "MIST: Offline Action RPG",
             "version": "1.8.15",
             "size": "244.14 MB",
             "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115288/512x512bb.jpg",
@@ -10523,120 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a28428a2-d76b-4025-9b4e-f8909681cb57/download",
                     "size": 191532892,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 421632964,
-            "name": "Fairy Village",
-            "version": "1.14.0",
-            "size": "218.74 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117386/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9d5ed121-9a1a-4dfd-8ec5-3cba0006063d/download",
-            "download_url": "https://check0ver.net/en/iapps/9d5ed121-9a1a-4dfd-8ec5-3cba0006063d/download",
-            "bundleIdentifier": "com.hyperbeard.fairyvillage",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117386/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.14.0",
-                    "date": "2026-12-18T21:43:22.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9d5ed121-9a1a-4dfd-8ec5-3cba0006063d/download",
-                    "size": 229365514,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 887911639,
-            "name": "Childhood Street Vendor",
-            "version": "1.0.35",
-            "size": "149.91 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185346/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a377b6d8-dfe7-441d-a835-e3a617d807cb/download",
-            "download_url": "https://check0ver.net/en/iapps/a377b6d8-dfe7-441d-a835-e3a617d807cb/download",
-            "bundleIdentifier": "vn.corochti.childhoodstreetvendor",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185346/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.35",
-                    "date": "2026-12-18T21:21:59.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a377b6d8-dfe7-441d-a835-e3a617d807cb/download",
-                    "size": 157192028,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 980308978,
-            "name": "ABC Spanish Kids Tracing Games",
-            "version": "13.0.0",
-            "size": "93.95 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/170646/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a2f24f2f-60a6-40fc-b829-fe48408a3ea3/download",
-            "download_url": "https://check0ver.net/en/iapps/a2f24f2f-60a6-40fc-b829-fe48408a3ea3/download",
-            "bundleIdentifier": "com.kidslearnalphabets.abcfuntracespanish",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/170646/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "13.0.0",
-                    "date": "2026-12-18T20:56:47.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a2f24f2f-60a6-40fc-b829-fe48408a3ea3/download",
-                    "size": 98513715,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
