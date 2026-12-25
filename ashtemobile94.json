@@ -10,6 +10,82 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 200832136,
+            "name": "Hot Slide",
+            "version": "2.5.16",
+            "size": "356.02 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177712/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a33688b8-bbf7-48ff-8525-a2bf6f05e370/download",
+            "download_url": "https://check0ver.net/en/iapps/a33688b8-bbf7-48ff-8525-a2bf6f05e370/download",
+            "bundleIdentifier": "com.tapcheer.hotslide",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/177712/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.5.16",
+                    "date": "2026-12-25T01:44:47.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a33688b8-bbf7-48ff-8525-a2bf6f05e370/download",
+                    "size": 373314027,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 707209875,
+            "name": "Three Kingdoms Tempest",
+            "version": "1.73.1",
+            "size": "252.49 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115480/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
+            "download_url": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
+            "bundleIdentifier": "net.gameduo.sg2",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115480/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.73.1",
+                    "date": "2026-12-25T01:24:27.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
+                    "size": 264754954,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 549148832,
             "name": "Dark Knight kiugi : Idle",
             "version": "0.0.161",
@@ -4405,44 +4481,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/9e7c4f72-8df7-4cb1-aa7f-28684564e324/download",
                     "size": 164018257,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 707209875,
-            "name": "Three Kingdoms Tempest",
-            "version": "1.73.0",
-            "size": "252.49 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115480/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
-            "download_url": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
-            "bundleIdentifier": "net.gameduo.sg2",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115480/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.73.0",
-                    "date": "2026-12-24T02:24:24.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9f20dbc8-c969-4b35-b696-708afb5e04f4/download",
-                    "size": 264754954,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a385fc80-ded3-478f-9f86-a45855c5e07c/download",
                     "size": 303132835,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 139584752,
-            "name": "Tiny Ride",
-            "version": "1.0.16",
-            "size": "207.69 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/187245/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a385fb5f-1390-41ae-bb55-0091532485ee/download",
-            "download_url": "https://check0ver.net/en/iapps/a385fb5f-1390-41ae-bb55-0091532485ee/download",
-            "bundleIdentifier": "com.tiny.ride.game",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/187245/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.16",
-                    "date": "2026-12-22T16:59:25.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a385fb5f-1390-41ae-bb55-0091532485ee/download",
-                    "size": 217778749,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
