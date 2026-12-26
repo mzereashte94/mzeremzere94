@@ -10,6 +10,196 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 137596151,
+            "name": "Hamgician: Idle RPG",
+            "version": "0.1.19",
+            "size": "114.78 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186976/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
+            "download_url": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
+            "bundleIdentifier": "com.avarlabs.uropia",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186976/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "0.1.19",
+                    "date": "2026-12-26T01:55:51.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
+                    "size": 120355553,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 525826933,
+            "name": "Duck War",
+            "version": "4.0.0",
+            "size": "240.02 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173066/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a30af618-df69-45bf-8fee-c94a132650d3/download",
+            "download_url": "https://check0ver.net/en/iapps/a30af618-df69-45bf-8fee-c94a132650d3/download",
+            "bundleIdentifier": "com.duck.war",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/173066/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "4.0.0",
+                    "date": "2026-12-26T00:59:36.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a30af618-df69-45bf-8fee-c94a132650d3/download",
+                    "size": 251679211,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 181882570,
+            "name": "ACADEM DREAMS: Adventure Saga",
+            "version": "1.1.6",
+            "size": "1.58 GB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/163619/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a2a6c174-983a-43f2-9bcf-62a133ffba04/download",
+            "download_url": "https://check0ver.net/en/iapps/a2a6c174-983a-43f2-9bcf-62a133ffba04/download",
+            "bundleIdentifier": "com.acdmgame.academdreams",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/163619/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.1.6",
+                    "date": "2026-12-26T00:35:59.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a2a6c174-983a-43f2-9bcf-62a133ffba04/download",
+                    "size": 1696512081,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 330165765,
+            "name": "Survivor Kingdoms",
+            "version": "3.60",
+            "size": "277.58 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115801/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e5277e3-c56d-4b14-9152-db593c9cc832/download",
+            "download_url": "https://check0ver.net/en/iapps/9e5277e3-c56d-4b14-9152-db593c9cc832/download",
+            "bundleIdentifier": "com.gamee.kingdoms.survivor.io",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115801/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "3.60",
+                    "date": "2026-12-26T00:26:40.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e5277e3-c56d-4b14-9152-db593c9cc832/download",
+                    "size": 291063726,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 768501350,
+            "name": "Wizard Survival: Roguelike RPG",
+            "version": "2.10.61",
+            "size": "648.08 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/176987/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
+            "download_url": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
+            "bundleIdentifier": "com.smoothie.WizardSurvival",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/176987/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.10.61",
+                    "date": "2026-12-26T00:23:12.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
+                    "size": 679561134,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 958691610,
             "name": "Knight Maidens: Idle RPG",
             "version": "1.12",
@@ -3468,44 +3658,6 @@
             "patreon": []
         },
         {
-            "id": 768501350,
-            "name": "Wizard Survival: Roguelike RPG",
-            "version": "2.10.59",
-            "size": "633.91 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/176987/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
-            "download_url": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
-            "bundleIdentifier": "com.smoothie.WizardSurvival",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/176987/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.10.59",
-                    "date": "2026-12-24T12:57:28.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a330f66e-ed2a-45b5-8bc0-56f1066a3c96/download",
-                    "size": 664702812,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
             "id": 726213993,
             "name": "Whispers of the Forest: Idle",
             "version": "1.3.6",
@@ -6457,44 +6609,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a250cfae-f011-4e62-9d40-8dd1b032543c/download",
                     "size": 317655613,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 137596151,
-            "name": "Hamgician: Idle RPG",
-            "version": "0.1.18",
-            "size": "114.77 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186976/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
-            "download_url": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
-            "bundleIdentifier": "com.avarlabs.uropia",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/186976/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "0.1.18",
-                    "date": "2026-12-24T00:52:40.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a384107f-da34-4365-b500-c89196103c9e/download",
-                    "size": 120345067,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
@@ -10523,120 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a287845d-957a-4f56-9658-3574b2b2e0ef/download",
                     "size": 102529761,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 251338051,
-            "name": "Forest Island",
-            "version": "4.2.0",
-            "size": "299.55 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/175049/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a0e6cc8e-dc9d-489d-86cd-8b30824e050c/download",
-            "download_url": "https://check0ver.net/en/iapps/a0e6cc8e-dc9d-489d-86cd-8b30824e050c/download",
-            "bundleIdentifier": "com.Nanali.ForestIsland.ios",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/175049/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "4.2.0",
-                    "date": "2026-12-23T12:55:52.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a0e6cc8e-dc9d-489d-86cd-8b30824e050c/download",
-                    "size": 314100940,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 354674252,
-            "name": "Dragons: Rise of Berk",
-            "version": "1.115.7",
-            "size": "726.77 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/138105/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9c849a6e-cff7-4af5-a04a-8d8810ae3997/download",
-            "download_url": "https://check0ver.net/en/iapps/9c849a6e-cff7-4af5-a04a-8d8810ae3997/download",
-            "bundleIdentifier": "com.ludia.dragons",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/138105/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.115.7",
-                    "date": "2026-12-23T12:49:31.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9c849a6e-cff7-4af5-a04a-8d8810ae3997/download",
-                    "size": 762073579,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 689573531,
-            "name": "Medabots Survivors: Robot Game",
-            "version": "2.11.0",
-            "size": "565.82 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/127475/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a12ab9f6-1592-46ed-8286-71a801a69618/download",
-            "download_url": "https://check0ver.net/en/iapps/a12ab9f6-1592-46ed-8286-71a801a69618/download",
-            "bundleIdentifier": "jp.co.imagineer.medarotsurvivors",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/127475/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.11.0",
-                    "date": "2026-12-23T12:44:49.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a12ab9f6-1592-46ed-8286-71a801a69618/download",
-                    "size": 593305272,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
