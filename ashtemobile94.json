@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 813465888,
+            "name": "ADHD SQUAD",
+            "version": "0.1.27",
+            "size": "333.99 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/157379/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a255e1b9-9f85-4adc-b622-ef08218efaf3/download",
+            "download_url": "https://check0ver.net/en/iapps/a255e1b9-9f85-4adc-b622-ef08218efaf3/download",
+            "bundleIdentifier": "com.skybull.danger.dungeon",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/157379/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "0.1.27",
+                    "date": "2026-12-26T12:28:07.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a255e1b9-9f85-4adc-b622-ef08218efaf3/download",
+                    "size": 350213898,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 560704008,
             "name": "Welding Simulator 3D",
             "version": "1.2.0",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a1b0f896-4d88-4a9a-9807-1136ffb2158e/download",
                     "size": 974808678,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 291144524,
-            "name": "Mini Legend - 4WD Racing Sim",
-            "version": "3.32.0",
-            "size": "483.06 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117186/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9daa7e53-3dd8-43e7-bf31-c809586e536d/download",
-            "download_url": "https://check0ver.net/en/iapps/9daa7e53-3dd8-43e7-bf31-c809586e536d/download",
-            "bundleIdentifier": "com.twitchyfinger.itunes.minilegend",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117186/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "3.32.0",
-                    "date": "2026-12-23T13:31:15.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9daa7e53-3dd8-43e7-bf31-c809586e536d/download",
-                    "size": 506525122,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
