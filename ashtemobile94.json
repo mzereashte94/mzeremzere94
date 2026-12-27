@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 716874481,
+            "name": "Warbox Sandbox",
+            "version": "1.93.0",
+            "size": "608.43 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/166765/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a2c7cc15-b6db-45b6-97a8-f4a256846982/download",
+            "download_url": "https://check0ver.net/en/iapps/a2c7cc15-b6db-45b6-97a8-f4a256846982/download",
+            "bundleIdentifier": "com.MadarGames.WarboxSandbox",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/166765/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.93.0",
+                    "date": "2026-12-27T21:06:11.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a2c7cc15-b6db-45b6-97a8-f4a256846982/download",
+                    "size": 637985095,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 267892931,
             "name": "Brain Test All-Star: IQ Boost",
             "version": "1.8.1",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a2ae05d6-aa72-4989-8021-4c77ad24f165/download",
                     "size": 170016112,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 629751693,
-            "name": "Pet Care Hospital- Idle Tycoon",
-            "version": "1.0.21",
-            "size": "93.64 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/139388/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a1ca5efd-1d05-4b0f-9e57-80b9f4bb4b39/download",
-            "download_url": "https://check0ver.net/en/iapps/a1ca5efd-1d05-4b0f-9e57-80b9f4bb4b39/download",
-            "bundleIdentifier": "com.maglickcoretech.petcarehospital",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/139388/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.21",
-                    "date": "2026-12-23T22:29:05.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a1ca5efd-1d05-4b0f-9e57-80b9f4bb4b39/download",
-                    "size": 98188656,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
