@@ -10,6 +10,82 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 16529974,
+            "name": "Weapon Too Big: Pixel Idle RPG",
+            "version": "1.0.9",
+            "size": "239.48 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185192/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a376bc3d-3ccb-402e-931d-a5959e8f7ffa/download",
+            "download_url": "https://check0ver.net/en/iapps/a376bc3d-3ccb-402e-931d-a5959e8f7ffa/download",
+            "bundleIdentifier": "com.khaki.weaponidle",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/185192/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.0.9",
+                    "date": "2026-12-27T00:22:33.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a376bc3d-3ccb-402e-931d-a5959e8f7ffa/download",
+                    "size": 251112980,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
+            "id": 558933346,
+            "name": "Hẻm 7: Banh Mi Cooking Game",
+            "version": "1.0.34",
+            "size": "150.99 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181674/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
+            "download_url": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
+            "bundleIdentifier": "com.streetcornerbread.game",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181674/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "1.0.34",
+                    "date": "2026-12-27T00:21:38.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
+                    "size": 158324490,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 544400420,
             "name": "Senses - Choose Romance Story",
             "version": "1.25.0",
@@ -5672,44 +5748,6 @@
             "patreon": []
         },
         {
-            "id": 558933346,
-            "name": "Hẻm 7: Banh Mi Cooking Game",
-            "version": "1.0.33",
-            "size": "138.29 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181674/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
-            "download_url": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
-            "bundleIdentifier": "com.streetcornerbread.game",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/181674/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.33",
-                    "date": "2026-12-24T12:06:36.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a358729b-40d8-4ab1-80c3-3a53bfc47853/download",
-                    "size": 145007575,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
             "id": 214119936,
             "name": "Spirit King Quest",
             "version": "0.9.7",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a1b0f780-74ae-4b25-a07f-e0497ee39d55/download",
                     "size": 242881658,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 551204936,
-            "name": "Ball of Ages",
-            "version": "2.3.1",
-            "size": "165.03 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/172883/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a309945e-f3c1-41a9-8b9d-1e7a93cab623/download",
-            "download_url": "https://check0ver.net/en/iapps/a309945e-f3c1-41a9-8b9d-1e7a93cab623/download",
-            "bundleIdentifier": "com.ludens.WeaponBallMasters",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/172883/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "2.3.1",
-                    "date": "2026-12-23T14:17:51.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a309945e-f3c1-41a9-8b9d-1e7a93cab623/download",
-                    "size": 173046497,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
