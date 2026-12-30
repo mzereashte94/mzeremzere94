@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 934019438,
+            "name": "Royal Sort™",
+            "version": "2.0.5",
+            "size": "181.19 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117517/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9e0bd803-2499-4b7a-949d-1b97cce4e0ae/download",
+            "download_url": "https://check0ver.net/en/iapps/9e0bd803-2499-4b7a-949d-1b97cce4e0ae/download",
+            "bundleIdentifier": "onetap.game.royal.sort",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/117517/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "2.0.5",
+                    "date": "2026-12-30T16:00:25.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9e0bd803-2499-4b7a-949d-1b97cce4e0ae/download",
+                    "size": 189991485,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 628879584,
             "name": "Parking Master Multiplayer 2",
             "version": "2.9.10",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/9f75c47d-2943-42f6-b0d3-0ece44c64000/download",
                     "size": 331077386,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 217207270,
-            "name": "JoJo's Bizarre Adventure: GS",
-            "version": "1.0.27",
-            "size": "1.67 GB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/183482/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/a36740f4-ec44-4a4d-a7c5-b4fc980f3a34/download",
-            "download_url": "https://check0ver.net/en/iapps/a36740f4-ec44-4a4d-a7c5-b4fc980f3a34/download",
-            "bundleIdentifier": "com.wanda.jojo.ios.global",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/183482/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.0.27",
-                    "date": "2026-12-25T09:19:05.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/a36740f4-ec44-4a4d-a7c5-b4fc980f3a34/download",
-                    "size": 1793148846,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
