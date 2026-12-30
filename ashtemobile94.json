@@ -10,6 +10,44 @@
     "headerURL": "https://ashtemobile.site/logo.png",
     "apps": [
         {
+            "id": 862050785,
+            "name": "Clear and Shoot",
+            "version": "4.4.71",
+            "size": "122.61 MB",
+            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/139338/512x512bb.jpg",
+            "badge": "",
+            "type": "games",
+            "install_url": "https://check0ver.net/en/iapps/9cf9d74c-582c-4e08-b1dd-a8052c36d75c/download",
+            "download_url": "https://check0ver.net/en/iapps/9cf9d74c-582c-4e08-b1dd-a8052c36d75c/download",
+            "bundleIdentifier": "com.Hyperlab.ClearAndShoot",
+            "marketplaceID": "",
+            "developerName": "AshteMobile",
+            "subtitle": "Awesome App",
+            "localizedDescription": "Downloaded from AshteMobile Source.",
+            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/139338/512x512bb.jpg",
+            "tintColor": "#04ecfc",
+            "category": "games",
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "4.4.71",
+                    "date": "2026-12-30T08:13:58.000000Z",
+                    "localizedDescription": null,
+                    "downloadURL": "https://check0ver.net/en/iapps/9cf9d74c-582c-4e08-b1dd-a8052c36d75c/download",
+                    "size": 128565903,
+                    "buildVersion": null,
+                    "minOSVersion": "14.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
+                }
+            },
+            "patreon": []
+        },
+        {
             "id": 24151822,
             "name": "Merge Cooking®",
             "version": "1.71.0",
@@ -10599,44 +10637,6 @@
                     "localizedDescription": null,
                     "downloadURL": "https://check0ver.net/en/iapps/a339f9b8-e0cd-4979-974f-02ab624387a3/download",
                     "size": 1095216660,
-                    "buildVersion": null,
-                    "minOSVersion": "14.0"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {
-                    "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads to you."
-                }
-            },
-            "patreon": []
-        },
-        {
-            "id": 29005674,
-            "name": "Tiny Warriors Rush - Idle TD",
-            "version": "1.17.5",
-            "size": "170.73 MB",
-            "icon": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115329/512x512bb.jpg",
-            "badge": "",
-            "type": "games",
-            "install_url": "https://check0ver.net/en/iapps/9edb1c27-511c-43ef-b0bf-606b91fe01a5/download",
-            "download_url": "https://check0ver.net/en/iapps/9edb1c27-511c-43ef-b0bf-606b91fe01a5/download",
-            "bundleIdentifier": "com.nlabsoft.defense.tinywarriors",
-            "marketplaceID": "",
-            "developerName": "AshteMobile",
-            "subtitle": "Awesome App",
-            "localizedDescription": "Downloaded from AshteMobile Source.",
-            "iconURL": "https://public-cdn.check0ver.com/E669C4F905734AED2E9E/115329/512x512bb.jpg",
-            "tintColor": "#04ecfc",
-            "category": "games",
-            "screenshots": [],
-            "versions": [
-                {
-                    "version": "1.17.5",
-                    "date": "2026-12-25T04:55:14.000000Z",
-                    "localizedDescription": null,
-                    "downloadURL": "https://check0ver.net/en/iapps/9edb1c27-511c-43ef-b0bf-606b91fe01a5/download",
-                    "size": 179023380,
                     "buildVersion": null,
                     "minOSVersion": "14.0"
                 }
